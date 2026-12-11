@@ -1,0 +1,6 @@
+{
+  "name": "LOLA SHOP",
+  "description": "LOLA SHOP — zamonaviy ayollar kiyimlari, nafis ko‘ylaklar, kostyumlar va moda aksessuarlari internet-do‘koni (frontend demo).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
